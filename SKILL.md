@@ -1,3 +1,8 @@
+---
+name: viralframe
+description: "Frame by frame measuring, decoding. No fake replicas. Rebuild high-complexity viral video edits (strobe, morph, teleport, typography, beat-locked cuts) by measuring the reference frame by frame, matching source on a scored match board, and auditing the result with the same ruler before delivery. Use when replicating or editing from a reference video."
+---
+
 # viralframe — Measure Every Frame, Audit Every Frame
 
 Frame by frame measuring, decoding. No fake replicas. Replicate or edit from a reference video by
