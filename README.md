@@ -174,7 +174,11 @@ creators. The cases above were measured from:
 
 ## Install
 
-Copy `SKILL.md` into your agent's skills directory, or point your agent at
+```bash
+npx skills add vibeisallyouneed/viralframe
+```
+
+Or copy `SKILL.md` into your agent's skills directory, or point your agent at
 it before a replica task.
 
 ## Built with
