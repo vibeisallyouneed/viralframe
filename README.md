@@ -73,13 +73,13 @@ One real audit makes the point: the reference measured **25.9% morph frames
 and 4.1 contents/sec**; the first final measured **0% morph and 2.2/sec**.
 It looked right. It measured fake. It didn't ship.
 
-![Frame-by-frame audit chart](assets/audit-chart.png)
+![Frame-by-frame audit chart](assets/audit-chart.svg)
 
 *One real audit, 2,610 frames measured on both sides. The first final copied
 the flicker shell and missed the morphing inside — rejected by numbers, not
 by taste. v6 was re-cut until the same ruler passed it.*
 
-![Frame-diff and luma curves, reference vs first final](assets/frame-diff-curve.jpg)
+![Frame-diff and luma curves, reference vs first final](assets/frame-diff-curve.svg)
 
 *Per-frame difference (MAD) and luma, reference (top) vs first final
 (bottom), segment bounds A–H. The reference evolves inside its bright
@@ -99,7 +99,7 @@ not after days of effects work have been spent dressing it up.
 The board is locked in and approved before a single frame is rendered.
 No board, no render.
 
-![Match board grid, segments A–H](assets/match-board-grid.jpg)
+![Match board grid, segments A–H](assets/match-board-grid.svg)
 
 *Real match board from the audit case above (8 segments, A–H; annotation
 column cropped for privacy, one face cell blurred). Scores were strict:
@@ -113,21 +113,21 @@ compares — the reference (top) and the replica (bottom) at **identical
 frame numbers**, with completely different source material. The content is
 new; the effect structure is measured, reproduced, and checked.
 
-![Strobe and morph, reference vs replica at the same frames](assets/effect-strobe-morph.jpg)
+![Strobe and morph, reference vs replica at the same frames](assets/effect-strobe-morph.svg)
 
 *Strobe + morph: dark code phase, bright morph phase, dark again — the
 phase flips land on the same frames in both. Reference:
 [mattiacupelli_](https://www.instagram.com/reel/DfHtML4IP_9/) (IG).
 Learning replica, not a repost.*
 
-![Teleport and motion-blur exit, reference vs replica at the same frames](assets/effect-teleport.jpg)
+![Teleport and motion-blur exit, reference vs replica at the same frames](assets/effect-teleport.svg)
 
 *Teleport + motion-blur exit: the subject glitches out in place and the
 frame empties on schedule. Reference:
 [francesco.mucciardi](https://www.instagram.com/reel/Df5sQxGtczg/) (IG).
 Learning replica, not a repost.*
 
-![Typography system, reference vs replica at the same frames](assets/effect-typography.jpg)
+![Typography system, reference vs replica at the same frames](assets/effect-typography.svg)
 
 *Typography system: screen-filling letters sweep past, then collapse to
 micro-text at the same frame. Reference:
@@ -136,7 +136,7 @@ micro-text at the same frame. Reference:
 
 ## Covers from the same workflow
 
-![Cover comparison, four replicas](assets/covers.jpg)
+![Cover comparison, four replicas](assets/covers.svg)
 
 *Four finished replicas shipped with one cover system (hero frame + title
 band + thumbnail strip; cropped here to the title band and strip).*
